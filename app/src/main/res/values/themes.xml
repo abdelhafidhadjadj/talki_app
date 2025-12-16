@@ -1,0 +1,16 @@
+<resources>
+    <!-- Normal app theme -->
+    <style name="Theme.Talki" parent="Theme.Material3.Light.NoActionBar" />
+
+    <!-- Phase 1: system splash -->
+    <style name="Theme.Talki.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@android:color/white</item>
+        <!-- If icon in app module: -->
+        <!-- <item name="windowSplashScreenAnimatedIcon">@drawable/ic_nibbblr_logo</item> -->
+        <!-- If icon in :core:resources module: -->
+        <item name="windowSplashScreenAnimatedIcon">
+            @drawable/ic_talki
+        </item>
+        <item name="postSplashScreenTheme">@style/Theme.Talki</item>
+    </style>
+</resources>
